@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body{
+    background: color #F5EFE6;
+}
+nav{
+    background-color:#0F4C5C;
+    color:white;
+    display: flex;
+    justify-content: space-between;
+    padding:20px 50px;
+    top:0;
+}
+.logo{
+    font-size: 32px;
+    font-weight: bold;
+}
+nav ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+nav ul li{
+    margin-right: 30px;
+}
+nav ul li a:hover{
+    color:rgb(22, 2, 2);
+    text-decoration: none;
+    transition:4s;
+}
+nav ul li a:hover{
+    color:rgb(13, 5, 2);
+}
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:20px;
+    background-color:#2EC4B6;
+}
+.left h1{
+    font-size:60px;
+    color: rgb(158, 211, 208);
+}
+.left p{
+    margin-top: 20px;
+    font-size: 20px;
+    color: rgb(23,11,11);
+}
+.hero h1{
+    font-size: 40px;
+    color:black;
+
+}
+.right{
+    margin-left: 100px;
+    height: 200px;
+    width: 400px;
+}    
+.hero p{
+    margin-top: 20px;
+    font-size: 20px;
+}
+
+.hero button{
+    margin-top: 25px;
+    padding: 15px 30px;
+    background-color:rgb(164, 109, 109);
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition:transform 0.2s ease,background-color 0.35s ease;
+}
+.hero button:hover{
+    background-color: green;
+    transform: translateY(-3px);
+}
+.container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap:20px;
+    padding: 40px;
+}
+.card{
+    background-color:#E8F6F3;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow:0 0 10px rgb(53, 143, 140);
+    
+}
+.health-card{
+    background-color: rgb(164, 109, 109);
+    width:350px;
+    padding: 25px;
+    margin: 20px auto;
+    border-radius: 25px;
+    box-shadow: 0 0 10px;
+}
+
+.chatbot input{
+    width: 70%;
+    padding: 10px;
+    border:none;
+    outline:none;
+    border-radius:15px;
+    background-color:#6a9ea8;
+}
+.chatbot button{
+    padding: 10px 20px;
+    background-color: rgb(164, 109, 109);
+    color:rgb(2, 2, 21);
+    border:none;
+    border-radius: 10px;
+
+}
+.chatbot{
+     height: 200px;
+    border:1px solid lightgray;
+    padding:20px;
+    margin-bottom: 10px;
+}
+.bot{
+    background-color: azure;
+    padding: 10px;
+    margin:10px;
+    border-radius: 8px;
+}
+footer{
+    background-color:rgb(27, 181, 168);
+    color:white;
+    text-align: center;
+    padding: 50px;
+    
+}
